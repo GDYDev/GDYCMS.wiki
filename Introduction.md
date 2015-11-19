@@ -3,7 +3,7 @@ Introduction
 - GDYCMS is a small and simple Content Management System (CMS) which enables you to build corporate website. 
 -  Materials can be easy updated by inexpert user with help of integrated editor and file management system.
 - This project require MSSQL 2012 or later, ASP.NET MVC4 or later.
-- GDYCMS is free and OpenSource software distributed under the GNU General Public License.
+- GDYCMS is free and OpenSource software distributed under the Microsoft public license (Ms-PL).
 	
 Features
 
